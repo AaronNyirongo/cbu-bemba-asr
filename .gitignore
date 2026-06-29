@@ -1,0 +1,17 @@
+# Ignore local temporary environment folders
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore massive raw datasets and compressed files
+data/
+*.wav
+*.mp3
+*.tar.gz
+
+# Ignore deep learning model weight checkpoints and local logs
+checkpoints/
+*.pt
+*.ckpt
+*.log
