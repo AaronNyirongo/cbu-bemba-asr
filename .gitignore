@@ -1,17 +1,31 @@
-# Ignore local temporary environment folders
-venv/
-.venv/
-__pycache__/
-.ipynb_checkpoints/
+# Model checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
 
-# Ignore massive raw datasets and compressed files
-data/
+# Hugging Face checkpoints
+checkpoint-*/
+
+# Training outputs
+wav2vec2-bemba*/
+BEST_MODEL_checkpoint-16800/
+
+# Dataset files
 *.wav
 *.mp3
-*.tar.gz
+*.arrow
 
-# Ignore deep learning model weight checkpoints and local logs
-checkpoints/
-*.pt
-*.ckpt
-*.log
+# Preprocessed datasets
+preprocessed_data/
+
+# Diagnostic experiments
+diagnostic-clean/
+diagnostic-clean-1000/
+
+# Python cache
+__pycache__/
+.cache/
+
+# Colab files
+.ipynb_checkpoints/
