@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or baseline model, please cite it as below."
+authors:
+  - family-names: "Nyirongo"
+    given-names: "Aaron"
+    affiliation: "The Copperbelt University"
+  - family-names: "Lifelo"
+    given-names: "Zita"
+    affiliation: "The Copperbelt University"
+title: "cbu-bemba-asr: Replicated BembaSpeech Baseline ASR Model"
+version: "v1.0-baseline"
+date-released: 2026-09-28
+repository-code: "https://github.com/AaronNyirongo/cbu-bemba-asr"
+license: "MIT"
